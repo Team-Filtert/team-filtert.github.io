@@ -6,5 +6,13 @@
     "type": "image",
     "tags": ["character-art"],
     "alt": "Nere character art"
+  },
+  "nere.png": {
+    "credit": "Ollie",
+    "credit_name": "Ollie",
+    "license": "CC-BY",
+    "type": "image",
+    "tags": ["character-art"],
+    "alt": "Nere character art"
   }
 }
