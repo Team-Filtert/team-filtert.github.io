@@ -84,3 +84,5 @@ There are also some other cool features planned, some of which will live in thei
 - A preprocessor similar to Svelte, for reactive components written in Go
 
 </details>
+
+###### I forgor to release the dev log on time...
